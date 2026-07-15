@@ -1,0 +1,14 @@
+# Node modules
+ai-resume-backend/node_modules
+ai-resume-frontend/node_modules
+
+# Env files
+ai-resume-backend/.env
+ai-resume-frontend/.env
+
+# Logs
+*.log
+
+# OS/editor files
+.DS_Store
+.vscode
